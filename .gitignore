@@ -1,0 +1,45 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Python 빌드 산출물 (editable install 시 생성)
+*.egg-info/
+build/
+dist/
+
+*.log
+.vscode
+
+# 테마 task 간 인계 파일 (extract → merge → load)
+/var/
+
+# Airflow local state
+airflow.db
+airflow.cfg
+logs/
+docs/
+diagrams/
+
+# Claude
+CLAUDE.md
+AGENTS.md
+.claude/
+.superpowers/
+.impeccable/
+
+# 평가(evals): 코드·README 는 커밋, gold 데이터와 런 기록은 로컬 전용
+# (폴더 자체는 .gitkeep 으로 유지. 데이터 재생성은 evals/README.md 참고)
+evals/**/gold/*
+!evals/**/gold/.gitkeep
+evals/**/runs/*
+!evals/**/runs/.gitkeep
+evals/title_dedup/*.json
+
+triple_candidate_articles.md

@@ -1,0 +1,285 @@
+{
+  "hasNext": false,
+  "items": [
+    {
+      "ranking": "4",
+      "code": "388",
+      "name": "아이폰",
+      "changeRate": "-1.99",
+      "risingCount": "3",
+      "fallingCount": "17",
+      "unchangedCount": "0",
+      "totalMarketCap": "3039025529000000",
+      "totalTradingVolume": "25108795",
+      "totalTradingValue": "10251799061000",
+      "topByChangeRate": [
+        {
+          "code": "251370",
+          "name": "와이엠티",
+          "value": "5.43",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock251370.svg"
+        },
+        {
+          "code": "126700",
+          "name": "하이비젼시스템",
+          "value": "0.82",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock126700.svg"
+        },
+        {
+          "code": "192440",
+          "name": "슈피겐코리아",
+          "value": "0.7",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock192440.svg"
+        }
+      ],
+      "topByMarketCap": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "1572648945000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "1258638344000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        },
+        {
+          "code": "009150",
+          "name": "삼성전기",
+          "value": "119958075000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock009150.svg"
+        }
+      ],
+      "topByTradingValue": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "4458434000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "4408878000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "009150",
+          "name": "삼성전기",
+          "value": "891779000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock009150.svg"
+        }
+      ],
+      "topByTradingVolume": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "16161347",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "034220",
+          "name": "LG디스플레이",
+          "value": "2759100",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock034220.svg"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "2559921",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        }
+      ],
+      "updatedAt": "2026-10-07T18:31:11+09:00"
+    },
+    {
+      "ranking": "5",
+      "code": "545",
+      "name": "온디바이스 AI",
+      "changeRate": "-1.98",
+      "risingCount": "1",
+      "fallingCount": "23",
+      "unchangedCount": "0",
+      "totalMarketCap": "2986326338000000",
+      "totalTradingVolume": "28795288",
+      "totalTradingValue": "10451712442000",
+      "topByChangeRate": [
+        {
+          "code": "405100",
+          "name": "큐알티",
+          "value": "2.01",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock405100.svg"
+        },
+        {
+          "code": "094360",
+          "name": "칩스앤미디어",
+          "value": "-0.08",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock094360.svg"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "-1.1",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        }
+      ],
+      "topByMarketCap": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "1572648945000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "1258638344000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        },
+        {
+          "code": "009150",
+          "name": "삼성전기",
+          "value": "119958075000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock009150.svg"
+        }
+      ],
+      "topByTradingValue": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "4458434000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "4408878000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "009150",
+          "name": "삼성전기",
+          "value": "891779000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock009150.svg"
+        }
+      ],
+      "topByTradingVolume": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "16161347",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "2559921",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        },
+        {
+          "code": "403870",
+          "name": "HPSP",
+          "value": "2034327",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock403870.svg"
+        }
+      ],
+      "updatedAt": "2026-10-07T18:31:04+09:00"
+    },
+    {
+      "ranking": "6",
+      "code": "173",
+      "name": "IT 대표주",
+      "changeRate": "-1.99",
+      "risingCount": "0",
+      "fallingCount": "6",
+      "unchangedCount": "0",
+      "totalMarketCap": "2930695864000000",
+      "totalTradingVolume": "23795987",
+      "totalTradingValue": "9507915000000",
+      "topByChangeRate": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "-1.1",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "006400",
+          "name": "삼성SDI",
+          "value": "-2.43",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock006400.svg"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "-2.82",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        }
+      ],
+      "topByMarketCap": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "1572648945000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "1258638344000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        },
+        {
+          "code": "006400",
+          "name": "삼성SDI",
+          "value": "45208482000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock006400.svg"
+        }
+      ],
+      "topByTradingValue": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "4458434000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "4408878000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "066570",
+          "name": "LG전자",
+          "value": "390780000000",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock066570.svg"
+        }
+      ],
+      "topByTradingVolume": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "value": "16161347",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg"
+        },
+        {
+          "code": "034220",
+          "name": "LG디스플레이",
+          "value": "2759100",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock034220.svg"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "value": "2559921",
+          "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg"
+        }
+      ],
+      "updatedAt": "2026-10-07T18:31:11+09:00"
+    }
+  ],
+  "cursor": "MTcz"
+}

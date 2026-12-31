@@ -1,0 +1,73 @@
+{
+ "companyName": "엔비디아",
+ "companyNameEng": "NVIDIA Corporation",
+ "summary": "이 회사는 인공지능(AI) 인프라 업체로 고난도 연산 문제 해결을 지원하기 위한 가속 컴퓨팅 사업을 영위한다.<br>사업부문은 Compute & Networking 부문과 Graphics 부문으로 구성된다.<br><br>Compute & Networking 부문에는 데이터센터용 가속 컴퓨팅 및 네트워킹 플랫폼, AI 솔루션 및 소프트웨어, 자동차 플랫폼 및 자율주행·전기차 솔루션(소프트웨어 포함) 등이 있다.<br>Graphics 부문은 게이밍 및 개인용 컴퓨터(PC) 용 GeForce GPU와 기업용 워크스테이션 그래픽용 Quadro/NVIDIA RTX GPU를 포함한다.<br><br>기술 스택에는 모든 NVIDIA GPU에서 구동되는 기반 개발 플랫폼인 NVIDIA CUDA를 비롯하여 다양한 도메인 특화 소프트웨어 라이브러리, 프레임워크, 알고리즘, 소프트웨어 개발 키트(SDK) 및 애플리케이션 프로그래밍 인터페이스(API) 등이 있다.<br>동사 플랫폼은 데이터센터, 게이밍, 전문 시각화 및 자동차 시장을 대상으로 한다.",
+ "summaries": {
+  "summary": "이 회사는 인공지능(AI) 인프라 업체로 고난도 연산 문제 해결을 지원하기 위한 가속 컴퓨팅 사업을 영위한다.<br>사업부문은 Compute & Networking 부문과 Graphics 부문으로 구성된다.<br><br>Compute & Networking 부문에는 데이터센터용 가속 컴퓨팅 및 네트워킹 플랫폼, AI 솔루션 및 소프트웨어, 자동차 플랫폼 및 자율주행·전기차 솔루션(소프트웨어 포함) 등이 있다.<br>Graphics 부문은 게이밍 및 개인용 컴퓨터(PC) 용 GeForce GPU와 기업용 워크스테이션 그래픽용 Quadro/NVIDIA RTX GPU를 포함한다.<br><br>기술 스택에는 모든 NVIDIA GPU에서 구동되는 기반 개발 플랫폼인 NVIDIA CUDA를 비롯하여 다양한 도메인 특화 소프트웨어 라이브러리, 프레임워크, 알고리즘, 소프트웨어 개발 키트(SDK) 및 애플리케이션 프로그래밍 인터페이스(API) 등이 있다.<br>동사 플랫폼은 데이터센터, 게이밍, 전문 시각화 및 자동차 시장을 대상으로 한다.",
+  "representativeName": "Jen-Hsun Huang",
+  "representativeId": "PRE",
+  "nation": "United States",
+  "employees": 42000,
+  "employeesLastUpdated": "2026-01-25",
+  "city": "SANTA CLARA, CA",
+  "address": "2788 San Tomas Expressway",
+  "url": "https://www.nvidia.com"
+ },
+ "industry": {
+  "code": "57101010",
+  "industryGroupKor": "반도체",
+  "name": "INDUSTRY57101010"
+ },
+ "stockItemListedInfo": {
+  "stockExchangeType": {
+   "code": "NSQ",
+   "zoneId": "EST5EDT",
+   "nationType": "USA",
+   "delayTime": 0,
+   "startTime": "0930",
+   "endTime": "1600",
+   "closePriceSendTime": "2031",
+   "nameKor": "나스닥 증권거래소",
+   "nameEng": "NASDAQ Stock Exchange",
+   "nationCode": "USA",
+   "nationName": "미국",
+   "name": "NASDAQ",
+   "stockType": "worldstock"
+  },
+  "stockExchange": "나스닥 증권거래소",
+  "currency": "USD",
+  "accountDate": "2026-01-25",
+  "listedAt": "1999-01-22T16:00:00-05:00",
+  "countOfListedStock": 24100000000,
+  "marketValue": "4,005,179,000",
+  "marketValueKrw": "5,360조 1,311억원",
+  "marketValueFull": "4,005,179,000,000"
+ },
+ "ownerInfoList": [
+  {
+   "investorName": "Vanguard Capital Management, LLC",
+   "position": 1540816358,
+   "outstanding": "6.39%"
+  },
+  {
+   "investorName": "BlackRock Institutional Trust Company, N.A.",
+   "position": 1238786908,
+   "outstanding": "5.14%"
+  },
+  {
+   "investorName": "State Street Investment Management (US)",
+   "position": 1009783437,
+   "outstanding": "4.19%"
+  },
+  {
+   "investorName": "Huang (Jen-Hsun)",
+   "position": 870512653,
+   "outstanding": "3.61%"
+  },
+  {
+   "investorName": "Fidelity Management & Research Company LLC",
+   "position": 866350499,
+   "outstanding": "3.59%"
+  }
+ ]
+}

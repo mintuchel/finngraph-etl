@@ -1,0 +1,30 @@
+{
+  "hasNext": false,
+  "items": [
+    {
+      "itemCode": "000660",
+      "itemName": "SK하이닉스",
+      "marketType": "KOSPI",
+      "sectorDescription": "SK그룹 계열의 세계적인 메모리 반도체 전문 제조업체. 주력 생산제품은 DRAM과 낸드플래시 및 MCP(Multi-chip Package)와 같은 메모리 반도체이며, Foundry 사업도 병행해 종합반도체 회사로 영역을 확장중. DRAM의 경우 세계 유수의 PC 관련 전자업체에 제품을 공급중이며, 낸드플래시는 Apple 등 세계적인 PC 및 스마트폰 제조업체, 메모리 모듈 업체, 그리고 휴대용 저장장치, SSD, 메모리 카드 생산 업체 등에 제품을 공급중. 25년3월 Intel社의 Non-volatile Memory Solutions Group의 옵테인 사업부를 제외한 NAND 사업 부문 전체 인수 완료."
+    },
+    {
+      "itemCode": "005930",
+      "itemName": "삼성전자",
+      "marketType": "KOSPI",
+      "sectorDescription": "삼성그룹 계열의 세계적 경쟁력을 보유한 전자 업체. DX 사업부문(TV, 모니터, 냉장고, 세탁기, 에어컨, HHP, 네트워크시스템, 컴퓨터 등), DS 사업부문(DRAM, NAND Flash, 모바일AP  등), SDC(스마트폰용 OLED 패널 등), Harman 사업부문(디지털 콕핏, 카오디오, 포터블/사운드바 스피커 등) 등의 총괄사업으로 나누어 독립 경영 중.OLED TV, 스마트폰 시장 확대로 양호한 매출 성장세를 기록중. 삼성SDI, 삼성전기, 삼성중공업, 제일기획, 호텔신라, 삼성SDS, 삼성바이오로직스 등의 지분 보유."
+    },
+    {
+      "itemCode": "036930",
+      "itemName": "주성엔지니어링",
+      "marketType": "KOSDAQ",
+      "sectorDescription": "반도체 전공정 장비, 디스플레이 장비(LCD 및 OLED 장비), 태양전지 장비 등을 개발, 생산, 판매하는 업체. 주요 제품으로는 반도체 제조장비인 SD System(ALD, HDPCVD, Dry Etch, MOCVD, UHVCVD), ALMO(ALD, CVD)와 디스플레이 제조장비인 LCD TFT 장비(PECVD), OLED LTPS TFT 장비(CVD), 태양전지 제조장비인 박막형(Thin film Si) 태양전지 제조장비(PECVD, MOCVD), 결정형(c-Si) 태양전지 제조장비(HJT, PECVD, PVD, RIE) 등. 반도체 장비 부문이 대부분의 매출을 차지."
+    },
+    {
+      "itemCode": "298040",
+      "itemName": "효성중공업",
+      "marketType": "KOSPI",
+      "sectorDescription": "효성에서 중공업 및 건설사업부문이 인적분할되어 재상장된 업체. 변압기, 차단기, 전동기, 감속기 등 전력기기(중공업) 사업을 영위하고 있으며, 아파트 및 오피스텔 공사 등 건설 사업도 영위.신규사업으로 전력사업부문의 전력공급·에너지 효율화 기술과 건설부문의 시공 역량을 기반으로 데이터센터 사업을 신규 성장동력으로 육성중. 산업설비 및 가스충전 시스템 분야에서 축적한 기술력과 사업 경험을 바탕으로 10년 이상 수소충전소 사업을 영위해 왔으며, 액화수소 생산플랜트, 수소충전소 구축 및 운영 등으로 사업영역을 확대해 나갈 계획."
+    }
+  ],
+  "cursor": null
+}

@@ -1,0 +1,139 @@
+{
+ "reutersCode": "NVDA.O",
+ "symbolCode": "NVDA",
+ "stockName": "엔비디아",
+ "stockExchangeName": "NASDAQ",
+ "marketValueKrwRaw": "5359330019900000",
+ "marketValueFullRaw": "4005179000000",
+ "fluctuationsRatioRaw": "-4.34",
+ "countOfListedStock": 24100000000,
+ "stockItemTotalInfos": [
+  {
+   "code": "basePrice",
+   "key": "전일",
+   "value": "166.19"
+  },
+  {
+   "code": "openPrice",
+   "key": "시가",
+   "value": "151.01",
+   "compareToPreviousPrice": {
+    "code": "5",
+    "text": "하락",
+    "name": "FALLING"
+   }
+  },
+  {
+   "code": "highPrice",
+   "key": "고가",
+   "value": "167.14",
+   "compareToPreviousPrice": {
+    "code": "2",
+    "text": "상승",
+    "name": "RISING"
+   }
+  },
+  {
+   "code": "lowPrice",
+   "key": "저가",
+   "value": "148.80",
+   "compareToPreviousPrice": {
+    "code": "5",
+    "text": "하락",
+    "name": "FALLING"
+   }
+  },
+  {
+   "code": "accumulatedTradingVolume",
+   "key": "거래량",
+   "value": "747,707,648"
+  },
+  {
+   "code": "accumulatedTradingValue",
+   "key": "대금",
+   "value": "1,209억 USD",
+   "valueDesc": "161조 7,241억원"
+  },
+  {
+   "code": "marketValue",
+   "key": "시총",
+   "value": "4조 52억 USD",
+   "valueDesc": "5,359조 3,300억원"
+  },
+  {
+   "code": "industryGroupKor",
+   "key": "업종",
+   "value": "반도체"
+  },
+  {
+   "code": "highPriceOf52Weeks",
+   "key": "52주 최고",
+   "keyDesc": "2026.10.06.",
+   "value": "243.37"
+  },
+  {
+   "code": "lowPriceOf52Weeks",
+   "key": "52주 최저",
+   "keyDesc": "2026.11.12.",
+   "value": "148.80"
+  },
+  {
+   "code": "per",
+   "key": "PER",
+   "keyDesc": "2026.07.",
+   "value": "20.99배"
+  },
+  {
+   "code": "eps",
+   "key": "EPS",
+   "keyDesc": "2026.07.",
+   "value": "7.92"
+  },
+  {
+   "code": "pbr",
+   "key": "PBR",
+   "keyDesc": "2026.07.",
+   "value": "17.53배"
+  },
+  {
+   "code": "bps",
+   "key": "BPS",
+   "keyDesc": "2026.07.",
+   "value": "9.48"
+  },
+  {
+   "code": "dividend",
+   "key": "주당배당금",
+   "keyDesc": "2026.10.",
+   "value": "1.00"
+  },
+  {
+   "code": "dividendYieldRatio",
+   "key": "배당수익률",
+   "keyDesc": "2026.10.",
+   "value": "0.60%"
+  },
+  {
+   "code": "dividendAt",
+   "key": "배당일",
+   "value": "2026.10.01."
+  },
+  {
+   "code": "exDividendAt",
+   "key": "배당락일",
+   "value": "2026.09.10."
+  },
+  {
+   "code": "faceValueDivisionRate",
+   "key": "액면변경",
+   "keyDesc": "2024.06.10.",
+   "value": "1:10 분할"
+  },
+  {
+   "code": "faceValue",
+   "key": "액면가",
+   "value": "N/A"
+  }
+ ],
+ "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/StockNVDA.O.svg"
+}

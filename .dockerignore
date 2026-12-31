@@ -1,0 +1,14 @@
+# 빌드 컨텍스트가 레포 루트이므로 로컬 전용/민감 파일을 반드시 제외한다.
+.git
+.venv
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache
+.ruff_cache
+*.egg-info
+uv.lock
+logs/
+# 테마 task 간 인계 파일
+var/

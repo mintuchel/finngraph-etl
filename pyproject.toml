@@ -1,0 +1,183 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finngraph-etl"
+version = "0.1.0"
+description = "Airflow 기반 ETL 파이프라인 (finngraph)"
+requires-python = ">=3.11"
+dependencies = [
+  "psycopg[binary]>=3.2",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "pykrx>=1.2.9",
+  "requests>=2.32",
+  "requests-ratelimiter>=0.7",
+  "beautifulsoup4>=4.12",
+  "lxml>=5.2",
+  "trafilatura>=2.0",
+  "kiwipiepy>=0.23.2",
+  "flashtext>=2.7",
+  "langchain-google-genai>=2.1",
+  "langchain-openai>=1.4.1",
+  "langchain-core>=0.3",
+  "typesafe-sdk>=0.7.5",
+  "neo4j>=5.26",
+  "yfinance>=1.9",
+]
+
+[dependency-groups]
+dev = [
+  "import-linter>=2.5",
+  "pytest>=8.2",
+  "ruff>=0.5",
+]
+
+[project.optional-dependencies]
+airflow = [
+  "apache-airflow>=3.3,<3.4",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [
+  "pipelines/**/prompts/",
+  "pipelines/**/ontology/",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "AIR"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["E501"]
+"evals/**" = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["pipelines", "tests", "dags", "evals"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pipelines*"]
+
+[tool.importlinter]
+root_package = "pipelines"
+
+[[tool.importlinter.contracts]]
+name = "common 은 도메인을 import 하지 않는다"
+type = "forbidden"
+source_modules = ["pipelines.common"]
+forbidden_modules = [
+  "pipelines.companies",
+  "pipelines.graph",
+  "pipelines.news",
+  "pipelines.researches",
+  "pipelines.stocks",
+  "pipelines.themes",
+  "pipelines.triples",
+]
+
+[[tool.importlinter.contracts]]
+name = "repositories 는 extractors·transformers·jobs 를 import 하지 않는다"
+type = "forbidden"
+source_modules = ["pipelines.*.repositories"]
+forbidden_modules = [
+  "pipelines.*.extractors",
+  "pipelines.*.transformers",
+  "pipelines.*.jobs",
+]
+
+[[tool.importlinter.contracts]]
+name = "companies.jobs 는 다른 도메인에서 import 하지 않는다"
+type = "forbidden"
+source_modules = [
+  "pipelines.graph",
+  "pipelines.news",
+  "pipelines.researches",
+  "pipelines.stocks",
+  "pipelines.themes",
+  "pipelines.triples",
+]
+forbidden_modules = ["pipelines.companies.jobs"]
+
+[[tool.importlinter.contracts]]
+name = "graph.jobs 는 다른 도메인에서 import 하지 않는다"
+type = "forbidden"
+source_modules = [
+  "pipelines.companies",
+  "pipelines.news",
+  "pipelines.researches",
+  "pipelines.stocks",
+  "pipelines.themes",
+  "pipelines.triples",
+]
+forbidden_modules = ["pipelines.graph.jobs"]
+
+[[tool.importlinter.contracts]]
+name = "news.jobs 는 다른 도메인에서 import 하지 않는다"
+type = "forbidden"
+source_modules = [
+  "pipelines.companies",
+  "pipelines.graph",
+  "pipelines.researches",
+  "pipelines.stocks",
+  "pipelines.themes",
+  "pipelines.triples",
+]
+forbidden_modules = ["pipelines.news.jobs"]
+
+[[tool.importlinter.contracts]]
+name = "researches.jobs 는 다른 도메인에서 import 하지 않는다"
+type = "forbidden"
+source_modules = [
+  "pipelines.companies",
+  "pipelines.graph",
+  "pipelines.news",
+  "pipelines.stocks",
+  "pipelines.themes",
+  "pipelines.triples",
+]
+forbidden_modules = ["pipelines.researches.jobs"]
+
+[[tool.importlinter.contracts]]
+name = "stocks.jobs 는 다른 도메인에서 import 하지 않는다"
+type = "forbidden"
+source_modules = [
+  "pipelines.companies",
+  "pipelines.graph",
+  "pipelines.news",
+  "pipelines.researches",
+  "pipelines.themes",
+  "pipelines.triples",
+]
+forbidden_modules = ["pipelines.stocks.jobs"]
+
+[[tool.importlinter.contracts]]
+name = "themes.jobs 는 다른 도메인에서 import 하지 않는다"
+type = "forbidden"
+source_modules = [
+  "pipelines.companies",
+  "pipelines.graph",
+  "pipelines.news",
+  "pipelines.researches",
+  "pipelines.stocks",
+  "pipelines.triples",
+]
+forbidden_modules = ["pipelines.themes.jobs"]
+
+[[tool.importlinter.contracts]]
+name = "triples.jobs 는 다른 도메인에서 import 하지 않는다"
+type = "forbidden"
+source_modules = [
+  "pipelines.companies",
+  "pipelines.graph",
+  "pipelines.news",
+  "pipelines.researches",
+  "pipelines.stocks",
+  "pipelines.themes",
+]
+forbidden_modules = ["pipelines.triples.jobs"]
